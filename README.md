@@ -73,24 +73,25 @@ Share your forked repository link with the organizers by **August 31, 2026**!
 # 🌸 [Your Name]'s Pookalam 2026 🌸
 
 ## 👨‍💻 About Me
-- **Name:** [Your Full Name]
-- **Branch:** [Your Branch]
-- **Semester:** [Your Semester]
-- **Contact Number:** [Your Contact Number]
-- **Programming Language Used:** [Language]
+- **Name:** SREELAKSHMI S J
+- **Branch:** COMPUTER SCIENCE
+- **Semester:** FIRST SEMESTER
+- **Contact Number:** 7902423523
+- **Programming Language Used:** html and css
 
 ## 🎨 My Pookalam
 
 ### Description
-[Write a brief description of your Pookalam design, inspiration, or the approach you took]
-
+🌺Geometric designs of flowers when aligned beautifully results in pookalam🏵️
+🌼The vibrant colors make the pookalam more attractive🌸. 
 ### Preview
 ![My Pookalam](output/pookalam-preview.png)
 *Add more images if you have multiple views or animations*
 
 ### Features
-- [Feature 1 - e.g., "Colorful geometric patterns"]
-- [Feature 2 - e.g., "Interactive elements"]
+🦋 vibrant flowers
+🦋 simple design<img width="1600" height="1600" alt="IMG-20260830-WA6008" src="https://github.com/user-attachments/assets/1b9b37ab-513e-4576-8e49-1dcb40d0f72d" />
+
 
 ## 🚀 How to Run
 
@@ -123,6 +124,7 @@ Code-A-Pookalam/
 ```
 
 ---
+<img width="1600" height="1600" alt="IMG-20260830-WA6008" src="https://github.com/user-attachments/assets/341e465b-8d7b-473a-8c18-bf1df1252359" />
 
 ## 💡 Tips for Participants
 
