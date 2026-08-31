@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onam Pookalam</title>
+<style>
+  body{
+    margin:0;
+    min-height:100vh;
+    display:grid;
+    place-items:center;
+    background:#8a8a8a;
+    background: radial-gradient(#9e9e9e, #5f5f5f);
+  }
+  .ground{
+    width:92vmin;
+    height:92vmin;
+    background:#7a7a7a url('https://www.transparenttextures.com/patterns/concrete-wall.png');
+    background-color:#8d8d8d;
+    border-radius:20px;
+    display:grid;
+    place-items:center;
+    position:relative;
+    box-shadow:inset 0 0 80px rgba(0,0,0,.4);
+  }
+  .pookalam{
+    width:80vmin;
+    height:80vmin;
+    position:relative;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+  }
+  /* all rings - from outer to inner */
+  .ring{
+    position:absolute;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+  }
+  .r1{ width:100%; height:100%; background:#ff9d00; box-shadow:inset 0 0 0 2px #ff9d00; }
+  .r2{ width:85%; height:85%; background:#fff; background:repeating-linear-gradient(90deg,#fff 0 8px,#e0e0e0 8px 12px); border:3px solid white; }
+  .r3{ width:78%; height:78%; background:#ff9d00; }
+  .r4{ width:62%; height:62%; background:#ffde1a; box-shadow:0 0 10px rgba(0,0,0,.1); }
+  .r5{ width:48%; height:48%; background:#c91a2a; }
+  .r6{ width:38%; height:38%; background:#d436a0; }
+  .r7{ width:30%; height:30%; background:#5e1e5e; border:3px solid #2e7d32; }
+  .r8{ width:16%; height:16%; background:white; border-radius:50%; padding:4px; }
+  .r8-inner{ width:100%; height:100%; border-radius:50%; background:#5e1e5e; display:grid; place-items:center; border:2px dashed white; }
+  .r9{ width:45%; height:45%; background:#a0205a; border-radius:50%; display:grid; place-items:center; color:white; font-size:3vmin; }
+
+  /* texture to look like flower petals */
+  .petal-texture{
+    background-image: radial-gradient(rgba(0,0,0,.15) 1px, transparent 1px);
+    background-size: 4px 4px;
+  }
+
+  /* outer pink bunches - 8 directions */
+  .bunch{
+    position:absolute;
+    width:6vmin;
+    height:4vmin;
+    background:#e9408a;
+    border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;
+    box-shadow: inset -2px -2px 6px rgba(0,0,0,.3);
+  }
+  .bunch.top{ top:-2%; left:50%; transform:translateX(-50%); }
+  .bunch.bottom{ bottom:-2%; left:50%; transform:translateX(-50%); }
+  .bunch.left{ left:-2%; top:50%; transform:translateY(-50%); }
+  .bunch.right{ right:-2%; top:50%; transform:translateY(-50%); }
+  .bunch.tl{ top:10%; left:10%; }
+  .bunch.tr{ top:10%; right:10%; }
+  .bunch.bl{ bottom:10%; left:10%; }
+  .bunch.br{ bottom:10%; right:10%; }
+
+  /* leaves for top and bottom */
+  .leaf{
+    position:absolute;
+    width:5vmin;
+    height:3vmin;
+    background:#1b5e20;
+    border-radius:0 100% 0 100%;
+  }
+
+
+  /* center rose */
+  .center-rose{
+    width:3vmin;
+    height:3vmin;
+    background:#c91a2a;
+    border-radius:50%;
+    box-shadow:0 0 0 2px #7a0a14, inset 0 0 4px rgba(0,0,0,.5);
+  }
+
+  /* small dark accents on orange ring like in photo */
+  .spoke{ position:absolute; width:78%; height:78%; border-radius:50%; }
+  .spoke i{
+    position:absolute;
+    width:3vmin; height:2vmin;
+    background:#7a0a14;
+    border-radius:50%;
+    top:50%; left:50%;
+  }
+</style>
+</head>
+<body>
+  <div class="ground">
+    <div class="pookalam">
+      <div class="ring r1 petal-texture"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3 petal-texture"></div>
+      <div class="ring r4 petal-texture"></div>
+      <div class="ring r5 petal-texture"></div>
+      <div class="ring r6"></div>
+      <div class="ring r7">
+        <div class="ring r8">
+          <div class="r8-inner">
+            <div class="center-rose"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- outer decoration -->
+      <div class="bunch top"></div>
+      <div class="bunch bottom"></div>
+      <div class="bunch left"></div>
+      <div class="bunch right"></div>
+      <div class="bunch tl"></div>
+      <div class="bunch tr"></div>
+      <div class="bunch bl"></div>
+      <div class="bunch br"></div>
+
+      <div class="leaf l1"></div>
+      <div class="leaf l2"></div>
+      <div class="leaf l3"></div>
+      <div class="leaf l4"></div>
+    </div>
+  </div>
+</body>
+</html>
