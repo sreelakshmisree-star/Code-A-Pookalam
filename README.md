@@ -25,7 +25,7 @@ Click the **Fork** button at the top right of this repository to create your own
 
 ### 2️⃣ Clone Your Fork
 ```bash
-git clone https://github.com/[YOUR-USERNAME]/Code-A-Pookalam.git.git
+git clone https://github.com/SREELAKSHMI S J /Code-A-Pookalam.git.git
 ```
 
 ### 3️⃣ Edit This README
